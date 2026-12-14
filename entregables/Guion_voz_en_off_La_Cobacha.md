@@ -34,7 +34,7 @@
 > Jueves y viernes hay DJ, y abren de cinco de la tarde a una de la mañana. ¡Te esperamos en Andador Carranza 8!
 
 ## Ganchos alternativos para el inicio (0:00 – 0:04)
-- "El Andador Carranza se puso de gala esta Navidad… y aquí escondido hay un bar de rock."
+- "El Andador Carranza se puso de gala esta Navidad… y aquí escondida hay una taberna de rock."
 - "Si vienes a ver las luces del Centro, no te vayas sin conocer este lugar."
 - "Desde Plaza de Armas estás a dos minutos del mejor rincón de rock del Centro."
 
@@ -44,11 +44,11 @@
 - Chuck Roast Sandwich: $120 · Poutine: $120 · Hot Dog Brioche: $99 · Croquetas de res (5): $99
 
 ## Notas del brief a respetar
-- Enfocar en **cerveza, cocina americana y ambiente de rock**. **No** presentarlo como bar de coctelería.
+- Enfocar en **cerveza, cocina americana y ambiente de rock**. Es una **taberna**: nunca llamarla "bar" ni presentarla como coctelería.
 - El Instagram **@lacobachataberna** viene impreso en la carta. Conviene confirmar con Angel (gerente) que es la cuenta oficial, junto con los hashtags y las promociones, que siguen pendientes. Si confirman una promoción para quien llegue por el video, agrégala al final.
 
 ## Descripción sugerida para la publicación
 El Andador Carranza brilla más que nunca esta Navidad ✨ y ahí te espera el rincón del rock 80/90 y la buena cerveza 🤘🍺
 Cerveza de grifo y artesanal, cocina clásica americana y DJ jueves y viernes.
 📍 Andador Carranza 8 (desde Plaza de Armas, por 5 de Mayo), Centro Histórico · 🕔 5:00 PM – 1:00 AM
-@lacobachataberna #Querétaro #CentroHistórico #CervezaArtesanal #RockClásico #QueretaroBares #AndadorCarranza #NavidadEnQuerétaro
+@lacobachataberna #Querétaro #CentroHistórico #CervezaArtesanal #RockClásico #TabernaQuerétaro #AndadorCarranza #NavidadEnQuerétaro
